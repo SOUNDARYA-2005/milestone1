@@ -1,0 +1,6 @@
+2026-02-01 INFO User login successful
+2026-02-01 ERROR Database connection failed
+2026-02-01 WARNING CPU usage high
+2026-02-01 INFO File uploaded
+2026-02-01 ERROR Disk full
+2026-02-01 INFO User logout
